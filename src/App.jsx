@@ -1,9 +1,28 @@
-import React from 'react'
-
+import Nav from "./components/sectoin1/Nav";
+import Product from "./components/section2/product";
+import Chose from "./components/section3/Chose";
+import ImageGrid from "./components/section4/ImageGrid";
+import GridProduct from "./components/section4/GridProduct";
+import Testimonail from "./components/section4/Testimonail";
+import RecentBlog from "./components/section4/RecentBlog";
+import Footer from "./components/section4/Footer";
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <div>
+    <div className="bg-[#006A4E] h-[650px]">
+      <Nav />
+      
+    </div>
+    
+    <Product/>
+    <Chose/>
+    <ImageGrid/>
+    <GridProduct/>
+    <Testimonail/>
+    <RecentBlog/>
+    <Footer/>
+    </div>
+  );
+};
 
-export default App
+export default App;
