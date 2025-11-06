@@ -1,5 +1,5 @@
 import Nav from "./components/sectoin1/Nav";
-import Product from "./components/section2/product";
+import Product from "./components/section2/Product";
 import Chose from "./components/section3/Chose";
 import ImageGrid from "./components/section4/ImageGrid";
 import GridProduct from "./components/section4/GridProduct";
