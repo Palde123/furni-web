@@ -9,10 +9,10 @@ import Footer from "./components/section4/Footer";
 const App = () => {
   return (
     <div>
-    <div className="bg-[#006A4E] h-[650px]">
-      <Nav />
-      
-    </div>
+   <div className="bg-[#006A4E] min-h-[650px] pb-10 sm:400">
+  <Nav />
+</div>
+
     
     <Product/>
     <Chose/>

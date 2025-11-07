@@ -6,7 +6,7 @@ import return1 from "../../assets/return.svg"
 import ChoseProduct from './ChoseProduct'
 const Chose = () => {
   return (
-    <div className='flex flex-row bg-[#eaf5f3]  h-[750px] p-25 '>
+    <div className='flex sm:flex-row  flex-col bg-[#eaf5f3] h-[1300px]  sm:h-[750px] p-5  sm:p-25'>
     <div className="">
         <h1 className='font-bold text-4xl '>Why Choose Us</h1>
          <p className='mt-5 text-gray-600'>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta iusto <br/> laborum tempore ipsum accusantium. Non nulla ducimus nisi hic labore?</p>
